@@ -16,6 +16,20 @@ export default {
         foreground: "hsl(var(--foreground) / <alpha-value>)",
         border: "hsl(var(--border) / <alpha-value>)",
         input: "hsl(var(--input) / <alpha-value>)",
+        "neon-green": {
+          DEFAULT: "hsl(var(--neon-green) / <alpha-value>)",
+          foreground: "hsl(var(--neon-green-foreground) / <alpha-value>)",
+          border: "var(--neon-green-border)",
+        },
+        "dark-gray": {
+          DEFAULT: "hsl(var(--dark-gray) / <alpha-value>)",
+          foreground: "hsl(var(--dark-gray-foreground) / <alpha-value>)",
+          border: "var(--dark-gray-border)",
+        },
+        warning: {
+          DEFAULT: "hsl(var(--warning-bg) / <alpha-value>)",
+          foreground: "hsl(var(--warning-foreground) / <alpha-value>)",
+        },
         card: {
           DEFAULT: "hsl(var(--card) / <alpha-value>)",
           foreground: "hsl(var(--card-foreground) / <alpha-value>)",
@@ -100,6 +114,7 @@ export default {
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        pulse: "pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
       },
     },
   },
