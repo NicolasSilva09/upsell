@@ -6,6 +6,7 @@ import CheckmarkItem from "@/components/CheckmarkItem";
 import TrustBadge from "@/components/TrustBadge";
 import ScarcityWarning from "@/components/ScarcityWarning";
 import { Video, FileText, Smartphone, DollarSign, Zap, Lock, Clock } from "lucide-react";
+import heroImage from "@assets/Captura de tela 2025-11-07 210037_1762560094001.png";
 
 export default function FlashSale() {
   const handlePurchase = () => {
@@ -31,6 +32,15 @@ export default function FlashSale() {
           </p>
           
           <CountdownTimer initialMinutes={10} onExpire={() => console.log("Offer expired")} />
+          
+          <div className="mt-8 mb-8">
+            <img 
+              src={heroImage} 
+              alt="Pack de Execuções Perfeitas" 
+              className="w-full max-w-3xl mx-auto rounded-md"
+              data-testid="img-hero"
+            />
+          </div>
         </div>
 
         <div className="text-center mb-12 space-y-4">
@@ -39,9 +49,7 @@ export default function FlashSale() {
           </h1>
           
           <p className="text-lg md:text-xl text-foreground max-w-2xl mx-auto" data-testid="text-subheading">
-            Você já decidiu começar. Agora decida evoluir mais rápido.
-            <br />
-            Treine com técnica, evite lesões e conquiste resultados reais — do jeito certo.
+            Decida evoluir. Treine com técnica, evite lesões e conquiste resultados reais.
           </p>
         </div>
 
